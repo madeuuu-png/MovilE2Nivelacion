@@ -1,0 +1,75 @@
+/* style7.css */
+
+/* Fuente suave y moderna */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #fdfbfb, #ebedee);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #6c63ff;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+h2 {
+    color: #ff6f91;
+    font-size: 1.8em;
+    margin-top: 30px;
+}
+
+/* Párrafo explicativo */
+p {
+    text-align: center;
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* Botón pastel con efecto hover */
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 24px;
+    font-size: 1em;
+    background-color: #ffb6b9;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ff6f91;
+}
+
+/* Lista de tareas */
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+li {
+    background-color: #fceef5;
+    margin: 10px 0;
+    padding: 15px 20px;
+    border-radius: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-size: 1.1em;
+    color: #444;
+    transition: transform 0.2s ease;
+}
+
+li:hover {
+    transform: scale(1.02);
+    background-color: #ffe0ec;
+}
